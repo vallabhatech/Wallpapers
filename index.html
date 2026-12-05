@@ -1,51 +1,18 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0d1015">
-  <meta name="description" content="Browse and download original-size anime wallpapers.">
-  <title>Wallhaven — Anime Wallpaper Gallery</title>
-  <link rel="preconnect" href="https://raw.githubusercontent.com">
-  <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0c1014"><meta name="description" content="Browse and download original-size anime wallpapers.">
+  <title>Wallhaven — Anime Wallpaper Gallery</title><link rel="preconnect" href="https://raw.githubusercontent.com"><link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#" aria-label="Wallhaven home"><span class="brand-mark">W</span><span>wall<span class="brand-accent">haven</span></span></a>
-    <span class="top-note">A personal anime wallpaper archive</span>
-    <a class="github-link" href="https://github.com/vallabhatech/wallpapers" target="_blank" rel="noreferrer">Repository <span aria-hidden="true">↗</span></a>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="eyebrow"><span class="eyebrow-dot"></span> THE WALLPAPER ARCHIVE</div>
-      <h1>Your next <span>desktop mood.</span></h1>
-      <p>Explore the collection. Open any image for a closer look, then grab the original file in full resolution.</p>
-      <div class="hero-stats"><div><strong id="result-count">420 wallpapers</strong><span>in the collection</span></div><span class="stat-divider"></span><div><strong>Original files</strong><span>no resized downloads</span></div></div>
-    </section>
-
-    <section class="toolbar" aria-label="Wallpaper controls">
-      <label class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search titles or filenames…" autocomplete="off"><kbd>/</kbd></label>
-      <div class="filter-row" id="filters">
-        <button class="filter-chip active" data-type="all" aria-pressed="true">All</button>
-        <button class="filter-chip" data-type="jpg" aria-pressed="false">JPG</button>
-        <button class="filter-chip" data-type="jpeg" aria-pressed="false">JPEG</button>
-        <button class="filter-chip" data-type="png" aria-pressed="false">PNG</button>
-      </div>
-      <label class="sort-select"><span>Sort</span><select id="sort"><option value="name">Name</option><option value="smallest">Smallest</option><option value="largest">Largest</option><option value="random">Shuffle</option></select></label>
-    </section>
-
-    <section id="wallpaper-grid" class="wallpaper-grid" aria-live="polite"></section>
-  </main>
-
-  <footer><span>WALLHAVEN <span class="footer-dot">·</span> MADE FOR WALLPAPER PEOPLE</span><a href="https://github.com/vallabhatech/wallpapers" target="_blank" rel="noreferrer">Browse the source <span aria-hidden="true">↗</span></a></footer>
-
-  <dialog id="preview-dialog" class="preview-dialog">
-    <button id="close-preview" class="close-button" aria-label="Close preview">×</button>
-    <div class="preview-art"><img id="preview-image" alt=""></div>
-    <div class="preview-details"><div><span class="preview-label">ORIGINAL WALLPAPER</span><h2 id="preview-name"></h2><p id="preview-meta"></p></div><a id="preview-download" class="primary-button" href="#" download>Download original <span aria-hidden="true">↓</span></a></div>
-  </dialog>
-
-  <script src="wallpapers.js"></script>
-</body>
-</html>
+<header><a class="logo" href="#" aria-label="Wallhaven home"><i>W</i>wall<span>haven</span></a><p>A personal anime wallpaper archive</p><a class="repo" href="https://github.com/vallabhatech/wallpapers" target="_blank" rel="noreferrer">Repository ↗</a></header>
+<main>
+<section class="hero"><label>✦ &nbsp; THE WALLPAPER ARCHIVE</label><h1>Your next<br><em>desktop mood.</em></h1><p>Explore the collection. Open any image for a closer look, then download the original file in full resolution.</p><div class="stats"><b id="count">421 wallpapers</b><span>in the collection</span><i></i><b>Original files</b><span>no resized downloads</span></div></section>
+<section class="tools" aria-label="Wallpaper controls"><label class="search">⌕ <input id="search" placeholder="Search titles or filenames…" type="search" autocomplete="off"><kbd>/</kbd></label><nav id="filters"><button class="filter active" data-type="all" aria-pressed="true">All</button><button class="filter" data-type="jpg" aria-pressed="false">JPG</button><button class="filter" data-type="jpeg" aria-pressed="false">JPEG</button><button class="filter" data-type="png" aria-pressed="false">PNG</button></nav><label class="sort">Sort <select id="sort"><option value="name">Name</option><option value="small">Smallest</option><option value="large">Largest</option><option value="random">Shuffle</option></select></label></section>
+<section id="grid" class="grid" aria-live="polite"></section>
+</main>
+<footer><span>WALLHAVEN · MADE FOR WALLPAPER PEOPLE</span><a href="https://github.com/vallabhatech/wallpapers" target="_blank" rel="noreferrer">Browse the source ↗</a></footer>
+<dialog id="preview"><button id="close" aria-label="Close preview">×</button><div class="large-wrap"><img id="large" alt=""></div><section class="preview-info"><div><label>ORIGINAL WALLPAPER</label><h2 id="pname"></h2><p id="pmeta"></p></div><a id="dl" download>Download original ↓</a></section></dialog>
+<script src="wallpapers.js"></script>
+</body></html>
